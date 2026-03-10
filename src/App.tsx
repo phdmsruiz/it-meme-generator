@@ -27,6 +27,19 @@ function GenerateMeme() {
     }
   }
 
+  function receiveMessage(){
+    switch(input){
+      case "1":
+        return <p className="text-white flex items-center justify-center">Always good to remember clouds aren't just for rain...</p>;
+      case "2":
+        return <p className="text-white flex items-center justify-center">Just call Amazon and save you the trouble</p>;
+      case "3":
+        return <p className="text-white flex items-center justify-center">Weekends for relaxing are for amateurs</p>;
+      case "4":
+        return <p className="text-white flex items-center justify-center">I swear AWS isn't sponsoring us</p>;
+    }
+  }
+
   return (
     <>
       <div  className="flex gap-2 mb-4">
@@ -40,6 +53,9 @@ function GenerateMeme() {
         <div className="mx-auto mx-width-sm">
             {receiveMeme()}
         </div>
+        <div className="text-lg">
+           {receiveMessage()}
+        </div>
       
       </div>
     </>
@@ -48,10 +64,14 @@ function GenerateMeme() {
 
 export default function App(){
   return(
+    
     <div className="min-h-screen bg-gray-900 text-white flex items-center justify-center">
+      
       <h1 className="text-4xl font-bold">IT Meme generator</h1>
+      
       <p>Being a software developer sometimes sucks. Click to find out the reason your code will break the next time</p>
       <GenerateMeme/>
     </div>
+  
   );
 }
