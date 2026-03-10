@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #1a1a1a; /* equivalente ao bg-gray-900 */
+  color: white;              /* texto visível */
+  margin: 0;                 /* remove margem padrão */
+  min-height: 100vh;         /* ocupa toda a tela */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
